@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #444;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"] input[type="name"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            font-size: 14px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        .extra-links {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+
+        .extra-links a {
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+    <div class="login-container">
+        <h2>Regjistro nje llogari</h2>
+
+        <form id="loginForm" method="POST" action="/login">
+            <label for="email">Email</label>
+            <input type="text" id="email" name="email" placeholder="shembull@doma.in" required>
+
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Name" required>
+
+            <label for="password">Password</label>
+            <input type="text" id="password" name="password" placeholder="••••••••" required>
+
+            <button type="submit"> <a href="index.html">Regjistrohu</a></button>
+        </form>
+
+        <div class="extra-links">
+            <p><a href="index.html">Vetem se ke llogari aktive !</a></p>
+        </div>
+</body>
+
+</html>
