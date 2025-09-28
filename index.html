@@ -3,29 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" a href="style.css">
-    <title>BIBLOTEKA QYTETIT</title>
+    <link rel="stylesheet" href="style.css">
+    <title>Kyqu Ne Biblotek</title>
 </head>
-  
+ <style>
+    body{
+      background-image: url(images/Untitled\ design\ \(5\).png);
+      background-repeat: no-repeat;
+      background-size: cover;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      
+    }
+  </style>
 <body>
-    
-  <div class="login-container">
-    <h2>Kyçu ne llogari</h2>
+    <div class="login-container">
+        <h2>Kyçu ne llogari</h2>
 
-    <form id="loginForm" method="POST" action="/login">
-      <label for="email">Email ose Username</label>
-      <input type="text" id="email" name="email" placeholder="shembull@doma.in" required>
+        <form id="loginForm" method="POST" action="login.php">
+            <label for="email">Email ose Username</label>
+            <input type="text" id="email" name="email" placeholder="user@gmail.com" required>
 
-      <label for="password">Fjalekalimi</label>
-      <input type="password" id="password" name="password" placeholder="••••••••" required>
+            <label for="password">Fjalekalimi</label>
+            <input type="password" id="password" name="password" placeholder="Sheno fjalekalimin" required>
 
-      <button type="submit">Hyr</button>
-    </form>
+            <button type="submit">Hyr</button>
+        </form>
 
-    <div class="extra-links">
-      <p><a href="forgotpw.html">Harrove fjalekalimin?</a></p>
-      <p>Nuk ke llogari? <a href="regjistrimi.html">Regjistrohu</a></p>
+        <div class="extra-links">
+            <p><a href="forgotpw.html">Harrove fjalekalimin?</a></p>
+            <p>Nuk ke llogari? <a href="regjistrimi.html">Regjistrohu</a></p>
+        </div>
     </div>
-  </div>
 </body>
 </html>
